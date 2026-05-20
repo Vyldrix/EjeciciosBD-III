@@ -12,12 +12,10 @@ Refactorización de la función `fn_iva_espana`. Se cambió su volatilidad de `V
 
 ### Desafío 2: Optimización de Búsqueda (Full Text Search)
 
-* 
-**Problema:** El uso de `LIKE '%cadena%'` en consultas genera un *Sequential Scan* (lectura fila por fila), lo que degrada el rendimiento.
+* **Problema:** El uso de `LIKE '%cadena%'` en consultas genera un *Sequential Scan* (lectura fila por fila), lo que degrada el rendimiento.
 
 
-* 
-**Solución:** Implementación de la extensión `pg_trgm` y creación de un índice `GIN` sobre las columnas `titulo` y `sinopsis` para acelerar búsquedas de texto parciales.
+* **Solución:** Implementación de la extensión `pg_trgm` y creación de un índice `GIN` sobre las columnas `titulo` y `sinopsis` para acelerar búsquedas de texto parciales.
 
 
 
@@ -27,8 +25,6 @@ Refactorización de reportes analíticos. Se reemplazaron subconsultas correlaci
 
 ### Desafío 4: Seguridad y Arquitectura
 
-* 
-**Privilegios:** Ajuste de funciones a `SECURITY DEFINER` para elevar privilegios de forma controlada.
+* **Privilegios:** Ajuste de funciones a `SECURITY DEFINER` para elevar privilegios de forma controlada.
 
-* 
-**Seguridad:** Implementación de `search_path` explícito en funciones para mitigar riesgos de ataques de "secuestro de esquema" (*schema hijacking*).
+* **Seguridad:** Implementación de `search_path` explícito en funciones para mitigar riesgos de ataques de "secuestro de esquema" (*schema hijacking*).
